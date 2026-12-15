@@ -16,7 +16,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Project 422"
 run/main_scene="res://world.tscn"
-config/features=PackedStringArray("4.6", "Mobile")
+config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
 [autoload]
@@ -132,65 +132,3 @@ dialogic_default_action={
 [rendering]
 
 renderer/rendering_method="mobile"
-
-[xogot]
-
-project/editorState=[{
-"column": 0,
-"current": true,
-"line": 16,
-"path": "res://world.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 17,
-"path": "res://tile_map_layer.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 73,
-"path": "res://hunter.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 22,
-"path": "res://player.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 47,
-"path": "res://enemy.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 8,
-"path": "res://navigation_manager.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 16,
-"path": "res://game_manager.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 11,
-"path": "res://ray_cast_2d.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 0,
-"path": "res://speech_marker.gd",
-"type": "file"
-}]
-project/breakpoints={
-"res://area_2d.gd": PackedInt32Array(),
-"res://character_body_2d.gd": PackedInt32Array(3),
-"res://hunter.gd": PackedInt32Array(),
-"res://navigation_manager.gd": PackedInt32Array(),
-"res://player.gd": PackedInt32Array(),
-"res://rigid_body_2d.gd": PackedInt32Array(),
-"res://tile_map_layer.gd": PackedInt32Array(8),
-"res://world.gd": PackedInt32Array(53),
-"res://world.tscn::GDScript_sl8kj": PackedInt32Array()
-}
-project/disabled_breakpoints={}
